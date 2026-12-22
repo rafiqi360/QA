@@ -46,7 +46,7 @@ samples of the Test Cases.
 Some of the samples of the Bug Report.
 
 <p align="center">
-  <img src="https://github.com/rafiqi360/content/blob/main/Daily%20Shopping%20Bug%20Report%20Dashboard.png" />
+  <img src="https://github.com/rafiqi360/content/blob/main/Daily%20Shopping%20Bug%20Reports(1).png" />
 </p>
 
 
