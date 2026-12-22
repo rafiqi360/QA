@@ -29,9 +29,10 @@ This report includes throughput, response time, and error rate analysis.
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rafiqi360&label=Profile%20Views&color=0e75b6&style=flat"/>
+  <img src="https://raw.githubusercontent.com/rafiqi360/content/main/Rafiqul_Islam_banner_100kb.jpg" 
+       width="100%" 
+       alt="Rafiqul Islam - SQA Engineer"/>
 </p>
-
 
 # Test Case Works for Bikalpo shop
 
