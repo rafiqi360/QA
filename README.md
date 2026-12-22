@@ -38,6 +38,7 @@ samples of the Test Cases.
 
 <p align="center">
   <img src="https://github.com/rafiqi360/content/blob/main/DailyShopping.png"/>
+   <img src="https://github.com/rafiqi360/content/blob/main/d2.png"/>
 </p>
 
 ### Bug Report
