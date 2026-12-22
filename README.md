@@ -60,9 +60,7 @@ Some of the samples of the Bug Report.
   <a href="https://www.linkedin.com/in/rafiqulislam233/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:rafiqul.islam01408@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white"/>
-  </a>
+  
 </p>
 
 ---
