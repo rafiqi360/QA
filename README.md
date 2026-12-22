@@ -32,9 +32,7 @@ This report includes throughput, response time, and error rate analysis.
 
 ### Test Case Works for Daily shopping
 
-### Test Cases
-
-samples of the Test Cases.
+Samples of the Test Cases.
 
 <p align="center">
   <img src="https://github.com/rafiqi360/content/blob/main/DailyShopping.png"/>
@@ -52,9 +50,7 @@ Some of the samples of the Bug Report.
 
 ### Test Case Works for RestoraJobs App
 
-### Test Cases
-
-samples of the Test Cases.
+Samples of the Test Cases.
 
 <p align="center">
   <img src="https://github.com/rafiqi360/content/blob/main/RJ1.png"/>
