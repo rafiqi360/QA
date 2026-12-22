@@ -51,9 +51,7 @@ Some of the samples of the Bug Report.
 
 
 
-<p align="center">
-  <img src="./Rafiqul_Islam_banner_100kb.webp" width="100%" alt="Rafiqul Islam - SQA Engineer"/>
-</p>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rafiqul-islam23344&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
