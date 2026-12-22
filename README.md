@@ -28,7 +28,9 @@ This report includes throughput, response time, and error rate analysis.
 ### 📝 Important Notes
 
 
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rafiqi360&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
 
 
 # Test Case Works for Bikalpo shop
@@ -116,41 +118,18 @@ Passionate about software quality assurance with practical experience in Manual,
 </p>
 
 ---
-
-### 📊 Testing Reports
-
-#### API Testing Report 01
-
-API testing project using Postman and Newman.  
-Explore the automated test execution report below.
-
-[View Newman Report 01](https://newmanreport01.netlify.app/)
-
-#### API Testing Report 02
-
-API testing project covering request and response validation.  
-Explore the test execution results below.
-
-[View Newman Report 02](https://newmanreport02.netlify.app/)
-
-#### Performance Testing Report
-
-Performance testing project using Apache JMeter.  
-Explore the performance test results and metrics below.
-
-[View Performance Report](https://performancetestreport01.netlify.app/)
-
 ---
 
 ### 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rafiqul-islam23344&show_icons=true&theme=default&hide_border=true" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafiqul-islam23344&layout=compact&hide_border=true" width="48%" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=rafiqi360&show_icons=true&theme=default&hide_border=true" width="48%"/>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafiqi360&layout=compact&theme=default&hide_border=true" width="48%"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rafiqul-islam23344&theme=default&hide_border=true" width="75%" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=rafiqi360&theme=default&hide_border=true" width="75%"/>
 </p>
 
 ---
