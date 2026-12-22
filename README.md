@@ -30,14 +30,14 @@ This report includes throughput, response time, and error rate analysis.
 
 
 
-### Test Case Works for Bikalpo shop
+### Test Case Works for Daily shopping
 
 ### Test Cases
 
 samples of the Test Cases.
 
 <p align="center">
-  <img src="https://github.com/rafiqul-islam23344/-4Beats/blob/master/Bikalpo%20testcase.png" />
+  <img src="https://github.com/rafiqi360/content/blob/main/DailyShopping.png"/>
 </p>
 
 ### Bug Report
