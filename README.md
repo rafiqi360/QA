@@ -28,11 +28,7 @@ This report includes throughput, response time, and error rate analysis.
 ### 📝 Important Notes
 
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/rafiqi360/content/main/Rafiqul_Islam_banner_100kb.jpg" 
-       width="100%" 
-       alt="Rafiqul Islam - SQA Engineer"/>
-</p>
+
 
 # Test Case Works for Bikalpo shop
 
@@ -70,6 +66,11 @@ Some of the samples of the Bug Report.
 </p>
 
 ---
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rafiqi360/content/main/Rafiqul_Islam_banner_100kb.jpg" 
+       width="100%" 
+       alt="Rafiqul Islam - SQA Engineer"/>
+</p>
 
 ### 🔍 Technical Expertise
 
