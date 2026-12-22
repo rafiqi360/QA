@@ -58,12 +58,13 @@ Samples of the Test Cases.
   <img src="https://github.com/rafiqi360/content/blob/main/restoraAdmin.png"/>
 </p>
 
-### Live Application Bugs
+### 🐞 Live Application Bugs
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/rafiqi360/content/main/R1.jpg" width="24%" />
   <img src="https://raw.githubusercontent.com/rafiqi360/content/main/R2.jpg" width="24%" />
   <img src="https://raw.githubusercontent.com/rafiqi360/content/main/R3.jpg" width="24%" />
-  <img src="https://raw.githubusercontent.com/rafiqi360/content/main/R4.png" width="28%" />
+  <img src="https://raw.githubusercontent.com/rafiqi360/content/main/R4.png" width="24%" />
 </p>
 
 <p align="center">
