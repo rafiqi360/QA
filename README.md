@@ -52,104 +52,126 @@ Some of the samples of the Bug Report.
 
 
 
-![coverphoto](https://raw.githubusercontent.com/rafiqul-islam23344/-4Beats/main/coverphoto.png)
-
-I am passionate about ensuring software quality through **Manual, Automation, API, and Performance Testing**. With a strong foundation in SDLC, STLC, and Agile methodologies, I aim to streamline and enhance the QA process effectively.
-
-## 🔍 Technical Expertise
-
-### ✅ **Manual Testing**
-- 📝 Test Plan, Test Scenarios, Test Case Writing
-- 🧠 Mind Mapping, Smoke Testing, Unit Testing
-- 🖥️ Exploratory & GUI Testing
-- 🔄 Regression, Stress, and Gamma Testing
-- 🛠️ Bug Reporting & Defect Tracking
-
-### 🚀 **Automation Testing**
-- 🌐 **Web Automation:** Selenium, TestNG, Maven
-- 📱 **Mobile Automation:** Appium
-- 🏗️ **Frameworks & IDEs:** Jasmine, IntelliJ, Eclipse
-
-### 🌐 **API & Performance Testing**
-- 🔗 **API Testing:** Postman, Newman
-- ⚡ **Performance Testing:** JMeter
-
-### 🔒 **Security & Database Testing**
-- 🛡️ **Security Testing Tool:** Nessus
-- 💾 **Database:** MySQL, SQLite
-- 🏷️ **SQL Queries for Database Validation**
-
-### 🛠️ **Project Management & Version Control**
-- 📌 **JIRA** for defect tracking and project management
-- 🔀 **Git, GitHub** for version control
-
-### 💻 **Programming Skills**
-- 🖥️ **Languages:** ![C](https://img.shields.io/badge/-C-blue) ![C++](https://img.shields.io/badge/-C++-blue) ![Java](https://img.shields.io/badge/-Java-orange) ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow) ![HTML](https://img.shields.io/badge/-HTML-red) ![CSS](https://img.shields.io/badge/-CSS-blue)
-- 🗄️ **Database Languages:** SQL
-- 📊 **Concepts:** Object-Oriented Programming (OOP), Data Structures & Algorithms
-- ### 🛠️ Languages & Tools  
-<p align="left">  
-  <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/> </a>  
-  <a href="https://isocpp.org/" target="_blank"> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/> </a>  
-  <a href="https://www.java.com/" target="_blank"> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/> </a>  
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/> </a>  
-  <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/> </a>  
-  <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/> </a>  
-  <a href="https://www.sqlite.org/" target="_blank"> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/> </a>  
-  <a href="https://www.mysql.com/" target="_blank"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> </a>  
-  <a href="https://www.jetbrains.com/idea/" target="_blank"> <img src="https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/> </a>  
-  <a href="https://maven.apache.org/" target="_blank"> <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/> </a>  
-  <a href="https://www.postman.com/" target="_blank"> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/> </a>  
-  <a href="https://www.selenium.dev/" target="_blank"> <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/> </a>  
-  <a href="https://testng.org/" target="_blank"> <img src="https://img.shields.io/badge/TestNG-FF8C00?style=for-the-badge&logo=testng&logoColor=white"/> </a>  
-  <a href="https://jmeter.apache.org/" target="_blank"> <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white"/> </a>  
-  <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank"> <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/> </a>  
-  <a href="https://docs.google.com/" target="_blank"> <img src="https://img.shields.io/badge/Google%20Docs-4285F4?style=for-the-badge&logo=googledocs&logoColor=white"/> </a>  
-  <a href="https://www.atlassian.com/software/jira" target="_blank"> <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/> </a>  
-  <a href="https://github.com/" target="_blank"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>  
-  <a href="#" target="_blank"> <img src="https://img.shields.io/badge/STLC-0078D7?style=for-the-badge&logo=testinglibrary&logoColor=white"/> </a>  
-  <a href="#" target="_blank"> <img src="https://img.shields.io/badge/SDLC-FF6C37?style=for-the-badge&logo=dev.to&logoColor=white"/> </a>  
-  <a href="https://www.scrum.org/" target="_blank"> <img src="https://img.shields.io/badge/Agile-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white"/> </a>  
-  <a href="https://www.tenable.com/products/nessus" target="_blank"> <img src="https://img.shields.io/badge/Nessus-1A82E2?style=for-the-badge&logo=tenable&logoColor=white"/> </a>  
-  <a href="https://appium.io/" target="_blank"> <img src="https://img.shields.io/badge/Appium-4B4B4B?style=for-the-badge&logo=appium&logoColor=white"/> </a>  
+<p align="center">
+  <img src="./Rafiqul_Islam_banner_100kb.webp" width="100%" alt="Rafiqul Islam - SQA Engineer"/>
 </p>
 
-  
-## 📫 Connect with Me
-- 🌍 **GitHub:** [github.com/rafiqul-islam23344](https://github.com/rafiqul-islam23344)
-- 💼 **LinkedIn:** [linkedin.com/in/rafiqulislam233](https://www.linkedin.com/in/rafiqulislam233/)
-- 📧 **Email:** rafiqul.islam01408@gmail.com
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rafiqul-islam23344&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  <a href="https://www.linkedin.com/in/rafiqulislam233/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:rafiqul.islam01408@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-💡 Always eager to learn and improve software quality! 🚀
+---
 
-## 🔥 My GitHub Streak  
-[![GitHub Streak](https://streak-stats.demolab.com?user=rafiqul-islam23344&theme=light-blue)  ](https://camo.githubusercontent.com/a673ba1e55ce9f93a803cab922f34a950a531c66825060881cbaa7ab206b2e45/68747470733a2f2f73747265616b2d73746174732e64656d6f6c61622e636f6d3f757365723d7261666971756c2d69736c616d3233333434267468656d653d6c696768742d626c7565)
+### 🔍 Technical Expertise
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rafiqul-islam23344&layout=compact&theme=light&card_width=445&langs_count=10)
+Passionate about software quality assurance with practical experience in Manual, API, Performance, and Automation Testing.
 
+- **Manual Testing:** Test Planning, Test Scenarios, Test Cases, Bug Reporting, Smoke, Regression, Exploratory & GUI Testing.
+- **Automation Testing:** Selenium WebDriver, TestNG, Maven & Appium.
+- **API Testing:** Postman, Newman, Request Validation & Response Assertions.
+- **Performance Testing:** Apache JMeter, Load Testing & Report Analysis.
+- **Database Testing:** MySQL, SQLite & SQL Queries.
+- **Security Testing:** Nessus.
+- **Project Management:** Jira, Agile & Scrum.
+- **Version Control:** Git & GitHub.
+- **Programming:** Java, C, C++, JavaScript & SQL.
 
+---
 
-![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=rafiqul-islam23344&theme=flat&no-bg=true&margin-w=15)
+### 🛠️ Languages & Tools
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
 
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&bg_color=30,ADD8E6,87CEFA)
+<p align="left">
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TestNG-FF8C00?style=for-the-badge&logo=testng&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Appium-4B4B4B?style=for-the-badge&logo=appium&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nessus-1A82E2?style=for-the-badge&logo=tenable&logoColor=white"/>
+</p>
 
+<p align="left">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
 
+---
 
+### 📊 Testing Reports
 
+#### API Testing Report 01
 
+API testing project using Postman and Newman.  
+Explore the automated test execution report below.
 
+[View Newman Report 01](https://newmanreport01.netlify.app/)
 
- 
----  
+#### API Testing Report 02
 
-## 📊 Total Commits  
-![GitHub Commit Count](https://komarev.com/ghpvc/?username=rafiqul-islam23344&label=Total+Commits&color=0e75b6&style=flat)  
+API testing project covering request and response validation.  
+Explore the test execution results below.
 
-## 📊 My GitHub Stats
-![Rafiqul's GitHub stats](https://github-readme-stats.vercel.app/api?username=rafiqul-islam23344&show_icons=true&bg_color=ADD8E6&title_color=005f9e&text_color=002244&icon_color=005f9e)
+[View Newman Report 02](https://newmanreport02.netlify.app/)
 
+#### Performance Testing Report
 
+Performance testing project using Apache JMeter.  
+Explore the performance test results and metrics below.
+
+[View Performance Report](https://performancetestreport01.netlify.app/)
+
+---
+
+### 📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rafiqul-islam23344&show_icons=true&theme=default&hide_border=true" width="48%" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafiqul-islam23344&layout=compact&hide_border=true" width="48%" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rafiqul-islam23344&theme=default&hide_border=true" width="75%" alt="GitHub Streak"/>
+</p>
+
+---
+
+### 📫 Connect with Me
+
+<p align="left">
+  <a href="https://github.com/rafiqul-islam23344">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/rafiqulislam233/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:rafiqul.islam01408@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  💡 Always eager to learn, grow, and improve software quality.
+</p>
 
 
 
