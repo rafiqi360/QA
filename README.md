@@ -50,7 +50,7 @@ Some of the samples of the Bug Report.
 </p>
 
 
-### Test Case Works for RestoraJobs
+### Test Case Works for RestoraJobs App
 
 ### Test Cases
 
